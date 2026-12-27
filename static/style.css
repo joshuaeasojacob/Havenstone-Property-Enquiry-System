@@ -1,0 +1,67 @@
+
+/* General page styling */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f6f8;
+    color: #222222;
+}
+
+/* Website header */
+
+header {
+    background-color: #10243A;
+    color: white;
+    padding: 25px 50px;
+    text-align: center;
+}
+
+/* Main heading */
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+    letter-spacing: 3px;
+}
+
+/* Tagline */
+
+header p {
+    color: #D6B56D;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+/* Main content */
+
+main {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+/* Welcome heading */
+
+main h2 {
+    color: #10243A;
+    font-size: 30px;
+}
+
+/* Description */
+
+main p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Button */
+
+.button {
+    display: inline-block;
+    background-color: #B69A60;
+    color: white;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+}

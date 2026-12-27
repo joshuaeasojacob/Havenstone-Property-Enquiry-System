@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Property Enquiry | Havenstone Properties</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>HAVENSTONE PROPERTIES</h1>
+        <p>WHERE EVERY STONE TELLS A STORY</p>
+    </header>
+
+    <main>
+        <h2>Property Enquiry Form</h2>
+
+        <p>Please provide your details and property requirements.</p>
+
+        <form action="/enquiry" method="POST">
+
+            <label>Full Name</label><br>
+            <input type="text" name="name" required><br><br>
+
+            <label>Phone Number</label><br>
+            <input type="tel" name="phone" required><br><br>
+
+            <label>Email Address</label><br>
+            <input type="email" name="email" required><br><br>
+
+            <label>Property Interest</label><br>
+            <select name="property_type" required>
+                <option value="">Select Property Type</option>
+                <option value="House">House</option>
+                <option value="Land">Land</option>
+                <option value="Apartment">Apartment</option>
+                <option value="Commercial Property">Commercial Property</option>
+            </select><br><br>
+
+            <label>Preferred Location</label><br>
+            <input type="text" name="location" required><br><br>
+
+            <label>Budget (in Rupees)</label><br>
+            <input type="number" name="budget" min="1" required><br><br>
+
+            <label>Additional Requirements</label><br>
+            <textarea name="message" rows="4"></textarea><br><br>
+
+            <button type="submit" class="button">
+                Submit Enquiry
+            </button>
+
+        </form>
+
+    </main>
+
+</body>
+</html>
